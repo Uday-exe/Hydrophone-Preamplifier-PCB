@@ -1,0 +1,26 @@
+Drill report for preampPractical.kicad_pcb
+Created on 2026-12-25T21:16:51+0530
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  B.Cu                      back
+
+
+Drill file 'preampPractical-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.300mm  0.0118"  (5 holes)
+    T2  0.710mm  0.0280"  (3 holes)
+    T3  0.950mm  0.0374"  (3 holes)
+    T4  1.000mm  0.0394"  (5 holes)  (with 3 slots)
+
+    Total plated holes count 16
+
+
+Drill file 'preampPractical-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+    T1  2.500mm  0.0984"  (4 holes)
+
+    Total unplated holes count 4
